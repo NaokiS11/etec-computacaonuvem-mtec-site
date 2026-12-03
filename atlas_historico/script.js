@@ -14,7 +14,7 @@ const records = [
         origin: "Estados Unidos",
         status: "Produção em série",
         summary: "Tanque médio conhecido pela mobilidade e pela ampla utilização pelas forças norte-americanas.",
-        image: "../m4a3e8.jpg",
+        image: "m4a3e8.jpg",
         stats: [4, 3, 4]
     },
     {
@@ -26,7 +26,7 @@ const records = [
         origin: "Estados Unidos",
         status: "Produção em série",
         summary: "Caçatanques leve projetado para alta mobilidade. Foi empregado em combate na fase final da guerra.",
-        image: "../hellcat.jpg",
+        image: "hellcat.jpg",
         stats: [2, 2, 5]
     },
     {
@@ -38,7 +38,7 @@ const records = [
         origin: "Estados Unidos",
         status: "Produção limitada durante a guerra",
         summary: "Tanque pesado que chegou à Europa no final do conflito e representou uma evolução dos blindados norte-americanos.",
-        image: "../m26.jpg",
+        image: "m26.jpg",
         stats: [4, 4, 3]
     },
     {
@@ -50,7 +50,7 @@ const records = [
         origin: "Estados Unidos",
         status: "Produção em série",
         summary: "Caça de longo alcance utilizado para escolta e superioridade aérea, também empregado em missões de ataque ao solo.",
-        image: "../P-51-30.webp",
+        image: "P-51-30.webp",
         stats: [2, 4, 5]
     },
     {
@@ -62,7 +62,7 @@ const records = [
         origin: "Estados Unidos",
         status: "Produção em série",
         summary: "Bombardeiro pesado empregado em campanhas estratégicas, conhecido por sua estrutura robusta e grande alcance.",
-        image: "../b-17.jpg",
+        image: "b-17.jpg",
         stats: [3, 5, 2]
     },
 
@@ -76,7 +76,7 @@ const records = [
         origin: "União Soviética",
         status: "Produção em série",
         summary: "Versão modernizada do T-34, com torre redesenhada. Tornou-se um dos principais tanques soviéticos no fim da guerra.",
-        image: "../t-34.jpg",
+        image: "t-34.jpg",
         stats: [4, 4, 4]
     },
     {
@@ -88,7 +88,7 @@ const records = [
         origin: "União Soviética",
         status: "Produção em série",
         summary: "Tanque pesado desenvolvido para enfrentar fortificações e blindados pesados durante o avanço soviético.",
-        image: "../is-2.jpg",
+        image: "is-2.jpg",
         stats: [5, 5, 2]
     },
     {
@@ -100,7 +100,7 @@ const records = [
         origin: "União Soviética",
         status: "Produção em série",
         summary: "Veículo de combate baseado no chassi do T-34, desenvolvido como caça-tanques e introduzido no fim do conflito.",
-        image: "../su_100.webp",
+        image: "su_100.webp",
         stats: [3, 5, 3]
     },
     {
@@ -112,7 +112,7 @@ const records = [
         origin: "União Soviética",
         status: "Produção em série",
         summary: "Caça leve e ágil que entrou em serviço em 1944 e foi utilizado principalmente na frente oriental.",
-        image: "../Yak3.jpg",
+        image: "Yak3.jpg",
         stats: [2, 3, 5]
     },
     {
@@ -124,7 +124,7 @@ const records = [
         origin: "União Soviética",
         status: "Produção em série",
         summary: "Aeronave de ataque ao solo amplamente utilizada pela aviação soviética durante toda a guerra.",
-        image: "../il2.jpg",
+        image: "il2.jpg",
         stats: [4, 4, 3]
     },
 
@@ -138,7 +138,7 @@ const records = [
         origin: "Alemanha",
         status: "Produção em série",
         summary: "Uma das versões finais mais produzidas do Panzer IV, empregado em diversas frentes de combate.",
-        image: "../pz.jpg",
+        image: "pz.jpg",
         stats: [3, 4, 3]
     },
     {
@@ -150,7 +150,7 @@ const records = [
         origin: "Alemanha",
         status: "Produção em série",
         summary: "Tanque pesado alemão que ganhou notoriedade pela proteção e pelo papel em diferentes teatros de operações.",
-        image: "../tiga.jpg",
+        image: "tiga.jpg",
         stats: [5, 5, 2]
     },
     {
@@ -162,7 +162,7 @@ const records = [
         origin: "Alemanha",
         status: "Produção em série",
         summary: "Versão tardia do Panther, um tanque médio projetado com foco em equilíbrio entre proteção, mobilidade e capacidade de combate.",
-        image: "../panthera.jpg",
+        image: "panthera.jpg",
         stats: [4, 4, 3]
     },
     {
@@ -174,7 +174,7 @@ const records = [
         origin: "Alemanha",
         status: "Produção em série",
         summary: "Uma das versões mais produzidas do caça Bf 109, utilizado pela Luftwaffe em várias frentes.",
-        image: "../bf.jpg",
+        image: "bf.jpg",
         stats: [2, 4, 5]
     },
     {
@@ -186,7 +186,7 @@ const records = [
         origin: "Alemanha",
         status: "Produção em série",
         summary: "Versão tardia do caça Fw 190 A, utilizada em missões de interceptação e defesa aérea.",
-        image: "../fw.jpg",
+        image: "fw.jpg",
         stats: [3, 4, 4]
     }
 ];
