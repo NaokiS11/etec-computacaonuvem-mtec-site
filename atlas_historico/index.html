@@ -1,23 +1,93 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-<head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Atlas de veículos militares da Segunda Guerra Mundial.">
-<title>Atlas Histórico | Segunda Guerra Mundial</title>
-<link rel="stylesheet" href="style.css"><script src="script.js" defer></script>
-</head>
-<body>
-<header class="topbar"><a class="brand" href="#inicio"><span class="brand-mark">A</span><span>ATLAS<span class="muted"> HISTÓRICO</span></span></a><span class="top-note">ENCICLOPÉDIA VISUAL · 1939–1945</span></header>
-<main id="inicio">
-<section class="hero"><div class="hero-copy"><p class="eyebrow">ARQUIVO DA SEGUNDA GUERRA MUNDIAL</p><h1>Máquinas que<br><span>marcaram uma era.</span></h1><p class="intro">Explore blindados e aeronaves utilizados durante a Segunda Guerra Mundial. Cada ficha reúne fotografia, contexto histórico e indicadores gerais inspirados na organização do War Thunder.</p><a class="primary-link" href="#nacoes">Explorar nações <span>↘</span></a></div><div class="hero-art" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="hero-symbol">✥</div><span class="art-caption">1939 — 1945 · HISTÓRIA E TECNOLOGIA</span></div></section>
-<section class="nation-section" id="nacoes"><div class="section-heading"><div><p class="eyebrow">ESCOLHA UMA COLEÇÃO</p><h2>Selecione uma nação</h2></div><p class="section-hint">5 veículos históricos em cada coleção.</p></div><div class="nation-grid">
-<button class="nation-card active" data-country="usa"><span class="nation-code">USA</span><span class="nation-name">Estados Unidos</span><span class="nation-desc">Blindados e aviação aliada</span><span class="card-arrow">↗</span></button>
-<button class="nation-card" data-country="ussr"><span class="nation-code">USSR</span><span class="nation-name">União Soviética</span><span class="nation-desc">Blindados e aviação soviética</span><span class="card-arrow">↗</span></button>
-<button class="nation-card" data-country="germany"><span class="nation-code">GER</span><span class="nation-name">Alemanha</span><span class="nation-desc">Blindados e Luftwaffe</span><span class="card-arrow">↗</span></button>
-</div></section>
-<section class="collection" id="colecao"><div class="collection-head"><div><p class="eyebrow" id="collection-eyebrow">COLEÇÃO · USA</p><h2 id="collection-title">Estados Unidos</h2></div><span class="count" id="vehicle-count">05 VEÍCULOS</span></div>
-<div class="filters"><label class="search-wrap"><span>⌕</span><input id="search" type="search" placeholder="Pesquisar veículo..." aria-label="Pesquisar veículos"></label><select id="type-filter" aria-label="Filtrar por categoria"><option value="all">Todas as categorias</option><option value="Tanque">Tanques</option><option value="Caça">Caças</option><option value="Bombardeiro">Bombardeiros</option><option value="Caça-bombardeiro">Caça-bombardeiros</option></select></div>
-<div class="vehicle-grid" id="vehicle-grid"></div><p class="empty-state" id="empty-state" hidden>Nenhum veículo encontrado. Tente outro termo.</p></section>
-</main><footer><span>ATLAS HISTÓRICO</span><span>Projeto educativo · Segunda Guerra Mundial</span></footer>
-<dialog id="vehicle-dialog" class="vehicle-dialog"><button class="close-dialog" id="close-dialog" aria-label="Fechar">×</button><div class="dialog-visual"><img id="dialog-image" alt=""></div><div class="dialog-content"><p class="eyebrow" id="dialog-country"></p><h2 id="dialog-title"></h2><p class="dialog-summary" id="dialog-summary"></p><div class="detail-grid"><div><span>PERÍODO DE USO</span><strong id="dialog-period"></strong></div><div><span>CLASSE</span><strong id="dialog-type"></strong></div><div><span>ORIGEM</span><strong id="dialog-origin"></strong></div><div><span>STATUS HISTÓRICO</span><strong id="dialog-status"></strong></div></div><div class="stats" id="dialog-stats"></div><p class="dialog-note">Indicadores qualitativos ilustrativos, inspirados na interface do War Thunder. Não representam valores oficiais do jogo nem substituem dados técnicos históricos.</p></div></dialog>
-</body></html>
+    <head>
+        <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Atlas de veículos militares da Segunda Guerra Mundial.">
+        <title>Atlas Histórico | Segunda Guerra Mundial</title>
+        <link rel="stylesheet" href="style.css"><script src="script.js" defer></script>
+    </head>
+    <body>
+        <header class="topbar"><a class="brand" href="#inicio"><span class="brand-mark">A</span><span>ATLAS<span class="muted"> HISTÓRICO</span></span></a><span class="top-note">ENCICLOPÉDIA VISUAL · 1939–1945</span></header>
+        <main id="inicio">
+        <section class="hero">
+            <div class="hero-copy">
+                <p class="eyebrow">ARQUIVO DA SEGUNDA GUERRA MUNDIAL</p>
+                <h1>Máquinas que<br><span>marcaram uma era.</span></h1>
+                <p class="intro">Explore blindados e aeronaves utilizados durante a Segunda Guerra Mundial. Cada ficha reúne fotografia, contexto histórico e indicadores gerais inspirados na organização do War Thunder.</p>
+                <a class="primary-link" href="#nacoes">Explorar nações <span>↘</span></a>
+            </div>
+            <div class="hero-art" aria-hidden="true">
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+                <div class="hero-symbol">✥</div>
+                <span class="art-caption">1939 — 1945 · HISTÓRIA E TECNOLOGIA</span>
+            </div>
+        </section>
+        <section class="nation-section" id="nacoes"><div class="section-heading">
+            <div>
+                <p class="eyebrow">ESCOLHA UMA COLEÇÃO</p><h2>Selecione uma nação</h2></div><p class="section-hint">5 veículos históricos em cada coleção.</p></div><div class="nation-grid">
+                <button class="nation-card active" data-country="usa">
+                    <span class="nation-code">EUA</span><span class="nation-name">Estados Unidos</span>
+                    <span class="nation-desc">Blindados e aviação aliada</span>
+                    <span class="card-arrow">↗</span>
+                </button> 
+                <button class="nation-card" data-country="ussr">
+                    <span class="nation-code">URSS</span><span class="nation-name">União Soviética</span>
+                    <span class="nation-desc">Blindados e aviação soviética</span>
+                    <span class="card-arrow">↗</span>
+                </button>
+                <button class="nation-card" data-country="germany">
+                    <span class="nation-code">ALEMANHA</span><span class="nation-name">Alemanha</span>
+                    <span class="nation-desc">Blindados e Luftwaffe</span>
+                    <span class="card-arrow">↗</span>
+                </button>
+            </div>
+        </section>
+        <section class="collection" id="colecao">
+            <div class="collection-head">
+                <div>
+                    <p class="eyebrow" id="collection-eyebrow">COLEÇÃO · EUA</p>
+                    <h2 id="collection-title">Estados Unidos</h2>
+                </div>
+                <span class="count" id="vehicle-count">05 VEÍCULOS</span>
+            </div>
+            <div class="filters">
+                <label class="search-wrap">
+                    <span>⌕</span>
+                    <input id="search" type="search" placeholder="Pesquisar veículo..." aria-label="Pesquisar veículos">
+                </label>
+                <select id="type-filter" aria-label="Filtrar por categoria">
+                    <option value="all">Todas as categorias</option>
+                    <option value="Tanque">Tanques</option>
+                    <option value="Caça">Caças</option>
+                    <option value="Bombardeiro">Bombardeiros</option>
+                    <option value="Caça-bombardeiro">Caça-bombardeiros</option>
+                </select>
+            </div>
+            <div class="vehicle-grid" id="vehicle-grid"></div>
+            <p class="empty-state" id="empty-state" hidden>Nenhum veículo encontrado. Tente outro termo.</p>
+        </section>
+        </main>
+        
+        <footer>
+            <span>ATLAS HISTÓRICO</span>
+            <span>Projeto educativo · Segunda Guerra Mundial</span>
+        </footer>
+        
+        <dialog id="vehicle-dialog" class="vehicle-dialog">
+            <button class="close-dialog" id="close-dialog" aria-label="Fechar">×</button>
+            <div class="dialog-visual"><img id="dialog-image" alt=""></div>
+            <div class="dialog-content"><p class="eyebrow" id="dialog-country"></p>
+                <h2 id="dialog-title"></h2><p class="dialog-summary" id="dialog-summary"></p>
+                <div class="detail-grid">
+                    <div><span>PERÍODO DE USO</span><strong id="dialog-period"></strong></div>
+                    <div><span>CLASSE</span><strong id="dialog-type"></strong></div>
+                    <div><span>ORIGEM</span><strong id="dialog-origin"></strong></div>
+                    <div><span>STATUS HISTÓRICO</span><strong id="dialog-status"></strong></div>
+                </div>
+                <div class="stats" id="dialog-stats"></div>
+                <p class="dialog-note">Indicadores qualitativos ilustrativos, inspirados na interface do War Thunder. Não representam valores oficiais do jogo nem substituem dados técnicos históricos.</p>
+            </div>
+        </dialog>
+    </body>
+</html>
